@@ -98,7 +98,7 @@ export default function App() {
     <Container className="py-4">
       <Row className="mb-3">
         <Col>
-          <h3 className="mb-1">Solicitudes</h3>
+          <h3 className="mb-1">Reporte envio de Juicios</h3>
         </Col>
       </Row>
 
