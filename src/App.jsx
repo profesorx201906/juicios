@@ -134,7 +134,7 @@ export default function App() {
       <Table striped bordered hover responsive className="align-middle">
         <thead className="text-center align-middle">
           <tr>
-            <th>Marca temporal</th>
+            <th>Fecha de Envío</th>
             <th>Dirección de correo electrónico</th>
             <th>Nombre Instructor</th>
             <th>Codigo Ficha</th>
